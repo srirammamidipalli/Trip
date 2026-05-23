@@ -1,0 +1,6 @@
+{
+  "name": "Our July Trip",
+  "description": "An interactive 7-day Southern India travel itinerary planner and budget tracker featuring detailed daily stopovers, route mapping, customizable expense logs, safety precautions, and beautiful visual image cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
